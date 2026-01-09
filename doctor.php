@@ -39,12 +39,12 @@ $result = $stmt->get_result();
     <div class="doctor-card">
         <img src="images/doctor1.jpg" alt="Dr Alan Almeida">
         <div class="doctor-info">
-            <h3>Dr. Alan Almeida</h3>
-            <span>Section Head – Nephrology</span>
+            <h3>Dr. Nishant</h3>
+            <span>Section Head - Nephrology</span>
             <p>
                 Consultant Nephrologist<br>
                 MBBS, MD, MNAMS<br>
-                Fellow – Indian Society of Nephrology
+                Fellow - Indian Society of Nephrology
             </p>
             <a href="appointment.php" class="btn">Book Appointment</a>
         </div>
@@ -55,7 +55,7 @@ $result = $stmt->get_result();
         <img src="images/doctor2.jpg" alt="Dr Amitav Shukla">
         <div class="doctor-info">
             <h3>Dr. Elly </h3>
-            <span>Head – ENT Department</span>
+            <span>Head - ENT Department</span>
             <p>
                 ENT Surgeon<br>
                 MS, DLO, FRCS (ENT)<br>
